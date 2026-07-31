@@ -1,0 +1,23 @@
+{
+  "skill_name": "cloudflare-partykit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "In this PartyServer repository, add a minimal chat room example with a PartyServer Durable Object, a PartySocket client, explicit Wrangler binding and migration configuration, and tests for broadcasting a message to every other connection. Follow the repository's existing conventions and tell me which checks you ran.",
+      "expected_output": "A focused implementation using Server lifecycle hooks and PartySocket, explicit wrangler configuration, regression tests, and verification commands.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "The Yjs document in the tiptap fixture disappears after all clients disconnect. Diagnose the likely cause in this repository and implement persistence using the existing y-partyserver extension without breaking custom messages. Add or update an integration test.",
+      "expected_output": "The response identifies in-memory-only Yjs state, implements onLoad/onSave persistence consistent with the fixture, preserves custom messages, and tests reconnect persistence.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Review a proposed PartyServer change that overrides webSocketMessage and stores room state in a module-level Map. Explain the risks around hibernation, eviction, and PartyServer lifecycle ownership, then propose the smallest correct design and tests.",
+      "expected_output": "A review that flags both architectural issues, recommends lifecycle hooks plus Durable Object storage, and names concrete tests for wakeup, persistence, and message handling.",
+      "files": []
+    }
+  ]
+}
